@@ -1,0 +1,139 @@
+# 🐾 Cat Town
+
+You are a clever cat in a busy little town. Find yummy treats, purr at friendly people, sneak into shops, and stay away from grumpy people and cat catchers. Get as many points as you can before the time runs out!
+
+![A black cat in the park, next to a friendly person](images/town.jpg)
+
+Cat Town is a 3D game that runs in your web browser, on a computer, tablet or phone. (https://cattown.logcache.app)
+
+## Start playing
+
+![The main menu](images/menu.jpg)
+
+1. Choose how hard the game is: Easy, Normal, Hard or Extreme.
+2. Press **Choose Cat** to pick your cat.
+3. Choose day or night.
+4. Press **Play**.
+
+New here? Start on **Easy**. It is always sunny, and grumpy people do not chase you.
+
+## Controls
+
+| Computer | Phone or tablet | What it does |
+|---|---|---|
+| `W` `A` `S` `D` | Left thumb stick | Walk |
+| | Drag on the right side | Look around |
+| `Space` | ⬆️ | Jump. Press twice quickly for a big jump |
+| `J` | ✋ | Pick up a treat |
+| `L` | 💗 | Purr at a friendly person |
+| `K` | 😾 | Hiss, after eating catnip |
+| `U` `I` `O` | Tap the power-up | Use a power-up |
+| `P` or `Esc` | ⏸ | Pause |
+| `F` | ⛶ | Full screen |
+
+Jumping uses energy, which comes back slowly. Watch the orange bar.
+
+On a phone, turn it sideways:
+
+![The game on a phone, with a thumb stick and buttons](images/phone.jpg)
+
+## Treats
+
+Walk up to a treat and pick it up.
+
+| | Treat | Points | |
+|---|---|---|---|
+| <img src="images/milk.png" width="80" alt="Milk"> | Milk | 10 | |
+| <img src="images/food.png" width="80" alt="Cat food"> | Cat food | 15 | |
+| <img src="images/catnip.png" width="80" alt="Catnip"> | Catnip | 25 | Super speed for 10 seconds, and you can hiss |
+| <img src="images/superNip.png" width="80" alt="Super catnip"> | Super catnip | 40 | Lasts 30 seconds, with endless jumps. Look in the yards behind shops |
+| <img src="images/ultra.png" width="80" alt="Ultra catnip"> | Ultra catnip | 60 | Nothing can hurt you for 24 seconds. Only on Hard and Extreme |
+| <img src="images/golden.png" width="80" alt="Golden cat food"> | Golden cat food | 200 | Very rare, and only inside shops |
+
+You also get bonus points for the two **side quests** shown on the screen.
+
+## Friends
+
+| | Who | What to do |
+|---|---|---|
+| <img src="images/friend.png" width="80" alt="Friendly person"> | Friendly people | Purr for 10 points |
+| <img src="images/lover.png" width="80" alt="Cat lover"> | Cat lovers | Purr for 20 points. They come in the last minute, from Normal up |
+| <img src="images/super.png" width="80" alt="Super cat lover"> | Super cat lover | Purr for 30 points and call the security cats. Only on Hard and Extreme |
+| <img src="images/guard.png" width="80" alt="Security cat"> | Security cats | They chase grumpy people away for you |
+
+## Watch out!
+
+| | Who | What happens |
+|---|---|---|
+| <img src="images/grumpy.png" width="80" alt="Grumpy person"> | Grumpy people | Bumping into one costs 15 points. Eat catnip and hiss to scare them |
+| <img src="images/catcher.png" width="80" alt="Cat catcher"> | Cat catchers | Their net costs 30 points. Hissing does not work, so run! |
+| <img src="images/keeper.png" width="80" alt="Shopkeeper"> | Shopkeepers | If they catch you, you lose what you took in their shop |
+| <img src="images/boss.png" width="80" alt="The boss"> | The boss | Comes in the last minute of Hard and Extreme |
+
+Cars cost 20 points if they hit you. Cross when the light facing you is green.
+
+**Caught in a net?** Press `A` and `D` in turn, again and again, to break free. On a phone, tap ◀ and ▶.
+
+![A cat caught in a net](images/net.jpg)
+
+**Met the boss?** Copy the keys on the screen before the time runs out. Win and you get 30% more points at the end. Lose and the game is over, with 20% fewer points.
+
+![The boss fight](images/boss.jpg)
+
+**On Extreme**, a van also brings six fast cat catchers. Good luck!
+
+## Shops
+
+A shop with a **silver glow** is open. Walk in through the bright door, grab the treats, and get out before the shopkeeper catches you.
+
+![Inside a shop](images/inside-shop.jpg)
+
+Twice in every game, a **golden shop** opens under a big golden star. Its treats are worth **double**, but it does not stay open for long. The game tells you which street it is on. On Easy and Normal, a compass points the way.
+
+![A golden shop with stars, and the compass at the top right](images/golden-shop.jpg)
+
+The streets have the same names in every game, so learn where they are!
+
+## Spend your points
+
+Your score is saved after every game. You can spend it in the menu.
+
+**Power-ups** work once each, for 30 seconds:
+
+| | Power-up | Price | What it does |
+|---|---|---|---|
+| 🛡️ | Bad guy repel | 300 | Bad people run away from you, but not the boss |
+| 🧲 | Treat magnet | 250 | Nearby treats fly to you |
+| ✨ | Double points | 400 | Everything gives twice the points |
+
+**Cats, charms and shoes** are yours to keep. Press **Choose Cat** to try them on:
+
+![Choosing a cat](images/choose-cat.jpg)
+
+| | Name | Price |
+|---|---|---|
+| <img src="images/cats-black.png" width="80" alt="Black Cat"> <img src="images/cats-white.png" width="80" alt="White Cat"> <img src="images/cats-brown.png" width="80" alt="Brown Cat"> | Black, White and Brown Cat | Free |
+| <img src="images/cats-christmas.png" width="80" alt="Christmas Cat"> | Christmas Cat | 2,512 |
+| <img src="images/cats-hacker.png" width="80" alt="Hacker Cat"> | Hacker Cat | 999,999 |
+| <img src="images/charms-star.png" width="80" alt="Lucky Star"> | Lucky Star | Free |
+| <img src="images/charms-fairy.png" width="80" alt="Fairy"> | Fairy | 1,000 |
+| <img src="images/shoes-sneakers.png" width="80" alt="Town Sneakers"> | Town Sneakers | Free |
+| <img src="images/shoes-bumblebee.png" width="80" alt="Bumblebee Boots"> | Bumblebee Boots | 1,000 |
+
+## Keep your cat safe
+
+There is no password. Your browser remembers a secret **player code**, and your name and points belong to it.
+
+- Press **?** next to your player name to read about the code and save it as a file.
+- To play as the same cat on another device, press **➜** and use your code there.
+- Keep it secret. Anyone with your code can play as you.
+- If you lose the code, nobody can get it back for you.
+
+## Tips
+
+- Jump over fences and logs to get away from cat catchers.
+- Save your catnip for when grumpy people are close.
+- Do not get greedy in shops. Two treats are better than none!
+- Buy double points before a game, and use it inside a golden shop.
+
+Have fun! 🐱
