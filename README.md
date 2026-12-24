@@ -41,20 +41,20 @@ On a phone, turn it sideways:
 
 Walk up to a treat and pick it up.
 
-| | Treat | Points | |
+| Image | Treat | Points | Description |
 |---|---|---|---|
-| <img src="images/milk.png" width="80" alt="Milk"> | Milk | 10 | |
-| <img src="images/food.png" width="80" alt="Cat food"> | Cat food | 15 | |
+| <img src="images/milk.png" width="80" alt="Milk"> | Milk | 10 | A small treat, easy to find |
+| <img src="images/food.png" width="80" alt="Cat food"> | Cat food | 15 | A tasty treat, easy to find |
 | <img src="images/catnip.png" width="80" alt="Catnip"> | Catnip | 25 | Super speed for 10 seconds, and you can hiss |
 | <img src="images/superNip.png" width="80" alt="Super catnip"> | Super catnip | 40 | Lasts 30 seconds, with endless jumps. Look in the yards behind shops |
-| <img src="images/ultra.png" width="80" alt="Ultra catnip"> | Ultra catnip | 60 | Nothing can hurt you for 24 seconds. Only on Hard and Extreme |
+| <img src="images/ultra.png" width="80" alt="Ultra catnip"> | Ultra catnip | 60 | You are immune from all effects for 24 seconds. Only appears on Hard and Extreme mode. |
 | <img src="images/golden.png" width="80" alt="Golden cat food"> | Golden cat food | 200 | Very rare, and only inside shops |
 
 You also get bonus points for the two **side quests** shown on the screen.
 
 ## Friends
 
-| | Who | What to do |
+| Image | Who | What to do |
 |---|---|---|
 | <img src="images/friend.png" width="80" alt="Friendly person"> | Friendly people | Purr for 10 points |
 | <img src="images/lover.png" width="80" alt="Cat lover"> | Cat lovers | Purr for 20 points. They come in the last minute, from Normal up |
@@ -63,7 +63,7 @@ You also get bonus points for the two **side quests** shown on the screen.
 
 ## Watch out!
 
-| | Who | What happens |
+| Image | Who | What happens |
 |---|---|---|
 | <img src="images/grumpy.png" width="80" alt="Grumpy person"> | Grumpy people | Bumping into one costs 15 points. Eat catnip and hiss to scare them |
 | <img src="images/catcher.png" width="80" alt="Cat catcher"> | Cat catchers | Their net costs 30 points. Hissing does not work, so run! |
@@ -100,7 +100,7 @@ Your score is saved after every game. You can spend it in the menu.
 
 **Power-ups** work once each, for 30 seconds:
 
-| | Power-up | Price | What it does |
+| Icon | Power-up | Price | What it does |
 |---|---|---|---|
 | 🛡️ | Bad guy repel | 300 | Bad people run away from you, but not the boss |
 | 🧲 | Treat magnet | 250 | Nearby treats fly to you |
@@ -110,7 +110,7 @@ Your score is saved after every game. You can spend it in the menu.
 
 ![Choosing a cat](images/choose-cat.jpg)
 
-| | Name | Price |
+| Image | Name | Price |
 |---|---|---|
 | <img src="images/cats-black.png" width="80" alt="Black Cat"> <img src="images/cats-white.png" width="80" alt="White Cat"> <img src="images/cats-brown.png" width="80" alt="Brown Cat"> | Black, White and Brown Cat | Free |
 | <img src="images/cats-christmas.png" width="80" alt="Christmas Cat"> | Christmas Cat | 2,512 |
