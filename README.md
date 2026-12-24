@@ -111,15 +111,37 @@ Your score is saved after every game. You can spend it in the menu.
 
 ![Choosing a cat](images/choose-cat.jpg)
 
+### Cats
+
 | Image | Name | Price |
 |---|---|---|
 | <img src="images/cats-black.png" width="80" alt="Black Cat"> <img src="images/cats-white.png" width="80" alt="White Cat"> <img src="images/cats-brown.png" width="80" alt="Brown Cat"> | Black, White and Brown Cat | Free |
+| <img src="images/cats-coolwhite.png" width="80" alt="Cool White Cat"> <img src="images/cats-coolbrown.png" width="80" alt="Cool Brown Cat"> <img src="images/cats-coolblack.png" width="80" alt="Cool Black Cat"> | Cool White, Cool Brown and Cool Black Cat (each) | 1,500 |
 | <img src="images/cats-christmas.png" width="80" alt="Christmas Cat"> | Christmas Cat | 2,512 |
+| <img src="images/cats-striped.png" width="80" alt="Striped Yellow Cat"> | Striped Yellow Cat | 3,000 |
+| <img src="images/cats-coolstriped.png" width="80" alt="Cool Striped Cat"> | Cool Striped Cat | 6,000 |
+| <img src="images/cats-lightgrey.png" width="80" alt="Light Grey Cat"> | Light Grey Cat | 20,000 |
 | <img src="images/cats-hacker.png" width="80" alt="Hacker Cat"> | Hacker Cat | 999,999 |
+
+### Charms
+
+A charm floats beside your cat.
+
+| Image | Name | Price |
+|---|---|---|
 | <img src="images/charms-star.png" width="80" alt="Lucky Star"> | Lucky Star | Free |
+| <img src="images/charms-jellyred.png" width="80" alt="Red Jellyfish"> <img src="images/charms-jellyblue.png" width="80" alt="Blue Jellyfish"> <img src="images/charms-jellygreen.png" width="80" alt="Green Jellyfish"> <img src="images/charms-jellyyellow.png" width="80" alt="Yellow Jellyfish"> <img src="images/charms-jellyviolet.png" width="80" alt="Violet Jellyfish"> | Red, Blue, Green, Yellow and Violet Jellyfish (each) | 500 |
 | <img src="images/charms-fairy.png" width="80" alt="Fairy"> | Fairy | 1,000 |
+| <img src="images/charms-jellychrome.png" width="80" alt="Chrome Jellyfish"> | Chrome Jellyfish | 6,000 |
+
+### Shoes
+
+| Image | Name | Price |
+|---|---|---|
 | <img src="images/shoes-sneakers.png" width="80" alt="Town Sneakers"> | Town Sneakers | Free |
+| <img src="images/shoes-red.png" width="80" alt="Red Shoes"> <img src="images/shoes-blue.png" width="80" alt="Blue Shoes"> <img src="images/shoes-green.png" width="80" alt="Green Shoes"> <img src="images/shoes-yellow.png" width="80" alt="Yellow Shoes"> <img src="images/shoes-violet.png" width="80" alt="Violet Shoes"> | Red, Blue, Green, Yellow and Violet Shoes (each) | 500 |
 | <img src="images/shoes-bumblebee.png" width="80" alt="Bumblebee Boots"> | Bumblebee Boots | 1,000 |
+| <img src="images/shoes-chrome.png" width="80" alt="Chrome Shoes"> | Chrome Shoes | 6,000 |
 
 ## Save your cat
 
