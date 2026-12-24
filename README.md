@@ -69,8 +69,9 @@ You also get bonus points for the two **side quests** shown on the screen.
 | <img src="images/catcher.png" width="80" alt="Cat catcher"> | Cat catchers | Their net costs 30 points. Hissing does not work, so run! |
 | <img src="images/keeper.png" width="80" alt="Shopkeeper"> | Shopkeepers | If they catch you, you lose what you took in their shop |
 | <img src="images/boss.png" width="80" alt="The boss"> | The boss | Comes in the last minute of Hard and Extreme |
+| <img src="images/car.png" width="80" alt="Car"> | Cars and buses | Getting hit costs 20 points and sends you tumbling through the air |
 
-Cars cost 20 points if they hit you. Cross when the light facing you is green.
+**Crossing the road?** Cross when the light facing you is green. Orange lights on a car or bus show which way it will turn.
 
 **Caught in a net?** Press `A` and `D` in turn, again and again, to break free. On a phone, tap ◀ and ▶.
 
@@ -84,7 +85,7 @@ Cars cost 20 points if they hit you. Cross when the light facing you is green.
 
 ## Shops
 
-A shop with a **silver glow** is open. Walk in through the bright door, grab the treats, and get out before the shopkeeper catches you.
+A shop with a **silver glow** means it is open. Walk in through the bright door, grab the treats, and get out before the shopkeeper catches you. If the shopkeeper catches you, you lose everything you took in that shop. Hissing after eating catnip works on shopkeepers too.
 
 ![Inside a shop](images/inside-shop.jpg)
 
@@ -120,14 +121,40 @@ Your score is saved after every game. You can spend it in the menu.
 | <img src="images/shoes-sneakers.png" width="80" alt="Town Sneakers"> | Town Sneakers | Free |
 | <img src="images/shoes-bumblebee.png" width="80" alt="Bumblebee Boots"> | Bumblebee Boots | 1,000 |
 
-## Keep your cat safe
+## Save your cat
 
-There is no password. Your browser remembers a secret **player code**, and your name and points belong to it.
+There is no password. Your browser remembers a secret **player code**, also called a UUID. Your name, points, cats and scores all belong to it.
 
-- Press **?** next to your player name to read about the code and save it as a file.
-- To play as the same cat on another device, press **➜** and use your code there.
-- Keep it secret. Anyone with your code can play as you.
-- If you lose the code, nobody can get it back for you.
+If you clear your browser or lose your device, the code is the only way to get your cat back. Save it before you need it!
+
+### Save your code
+
+1. In the main menu, press **➜** next to your player name.
+
+   ![The player name, the question mark and the arrow](images/player-buttons.png)
+
+2. Press **💾 Save as a file**. A file called `cat-town-code.txt` is downloaded. You can also press **📋 Copy** and paste the code into your notes.
+3. Keep it somewhere safe that you can find again.
+
+![The player page, with the code at the top and log in below](images/player-code.jpg)
+
+### Load your code
+
+Do this on a new phone or computer, or if your browser forgot you.
+
+1. In the main menu, press **➜** next to the player name.
+2. Look for **Already have a code?** Then do one of these:
+   - Press **📂 Open a saved file** and choose `cat-town-code.txt`.
+   - Or paste your code into the box.
+3. Press **🔑 Log in**. The game reloads, and your cat is back with your name and points.
+
+**Careful:** logging in replaces the cat that is on that device now. If you want to keep that one too, save its code first.
+
+### Remember
+
+- **Keep your code secret.** Anyone who has it can play as you and spend your points.
+- **Nobody can find a lost code for you.**
+- Press **?** next to your player name to read about the code in the game.
 
 ## Tips
 
